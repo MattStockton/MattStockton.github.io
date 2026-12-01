@@ -1,3 +1,61 @@
+- title: "Trying bigger things with agents"
+  slug: "trying-bigger-things-with-agents"
+  date: "Nov 28, 2026"
+  datetime: "2026-11-28"
+  theme: "Working with models"
+  url: "https://x.com/mstockton/status/2126796042473771009"
+  summary: "I think people underestimate both what the models can do and the chance that an ambitious attempt will work."
+  paragraphs:
+    - "<a href=\"https://x.com/poteto/status/2126754224843473374\">Lauren Tan's post about ambitious prompts</a> reminded me of an Anthropic write-up about saving your state, letting Claude work, and starting over if it went off the rails. When I first read that, I immediately got it. It was already how I was using Claude Code. Just trying things, knowing it was almost free to start over."
+    - "Now you can make much bigger bets. Even something you think is unlikely to succeed can be worth trying because it just might. You still have to verify the outputs."
+    - "I think a lot of people aren't attempting things because they don't realize they're possible, or substantially underestimate the probability of success. We don't need a lot more progress at the frontier to get much more value out of what's already here."
+
+- title: "Who leads AI adoption?"
+  slug: "who-leads-ai-adoption"
+  date: "Nov 24, 2026"
+  datetime: "2026-11-24"
+  theme: "Company adoption"
+  url: "https://x.com/mstockton/status/2125390822292042026"
+  summary: "I think AI adoption needs a technically informed CEO and people doing the work who have permission to experiment."
+  paragraphs:
+    - "<a href=\"https://x.com/ajkemps/status/2125289098357125243\">@ajkemps wrote about executives competing to own their company's AI strategy</a>. That doesn't surprise me. AI changes what work can get done, which teams work together, and even which teams should exist."
+    - "In my view, the ideal setup is an opinionated, technically proficient CEO who understands what's possible, with people doing the work having permission to experiment and figure things out. That pairing seems rare."
+    - "When the CEO delegates all of this without a view, it makes sense that different functions will fight to take the lead. Any of them could. I don't think that's a good thing, and I think it's going to lead to a lot of waste."
+
+- title: "Have the agent ask you questions"
+  slug: "have-the-agent-ask-you-questions"
+  date: "Nov 21, 2026"
+  datetime: "2026-11-21"
+  theme: "Agent design"
+  url: "https://x.com/mstockton/status/2124215394525491373"
+  summary: "Having the agent ask specific questions can make it easier to explain what you want."
+  paragraphs:
+    - "<a href=\"https://x.com/mattpocockuk/status/2124214098984370645\">Matt Pocock proposed a writing app</a> where the agent sends you sentences to score, then uses your answers to learn your writing preferences. I like the idea of having the agent ask you questions. The grill-me skill does this, and even putting 'ask me questions exhaustively' in your prompt can help."
+    - "This feels like it works extremely well. I'd like to see more products try it, especially ways to ask questions that take very little effort to answer."
+
+- title: "When steering the model might get in its way"
+  slug: "when-steering-the-model-gets-in-its-way"
+  date: "Nov 17, 2026"
+  datetime: "2026-11-17"
+  theme: "Software engineering"
+  url: "https://x.com/mstockton/status/2122842605683724738"
+  summary: "Steering still helps a lot, but I think some of our architectural constraints will eventually make the result worse."
+  paragraphs:
+    - "<a href=\"https://x.com/jacsebl/status/2122725653833244769\">Jacob Lauritzen argues</a> that engineers' architectural judgment could eventually get in the way of better results from agents. I think he's directionally right, but steering still helps a lot today."
+    - "I've held onto the belief that these tools are accessible to everyone, but are exponential multipliers for people who know what good looks like. Often that means prescribing architectures or patterns. I think this still matters a ton."
+    - "Eventually, I do think some of those constraints will make the result worse, and you'd be better off staying quiet. Bitter lesson for sure."
+
+- title: "Investing beyond the spreadsheet"
+  slug: "investing-beyond-the-spreadsheet"
+  date: "Nov 12, 2026"
+  datetime: "2026-11-12"
+  theme: "Investment research"
+  url: "https://x.com/mstockton/status/2121073070475723233"
+  summary: "AI is making mechanical investment research easier, but spreadsheets and sentiment analysis won't tell you everything."
+  paragraphs:
+    - "I was responding to <a href=\"https://x.com/FundamentEdge/status/2121053643440861246\">a discussion FundamentEdge shared from @SurinderCap1tal</a>. AI is leveling the playing field for a bunch of mechanical things in investing that might not matter that much if you're playing the long game."
+    - "I still think there's value in stepping away from the glowing rectangle and thinking about jobs to be done and second-order effects. Spreadsheets are cool, but they can't tell you everything. Neither can AI sentiment analysis."
+
 - title: "Making handwritten census records explorable"
   slug: "making-handwritten-census-records-explorable"
   date: "Nov 10, 2026"
@@ -9,6 +67,8 @@
     - "There's a lot of unstructured data that has been too tedious to make sense of: scanned PDFs, handwriting, weirdly designed tables, or just too much information. I spent a few hours building an app to explore the handwritten 1950 census records for Shorewood, Wisconsin. I was blown away by how much we could do with them."
     - "My starting prompt was simple: find and use the handwritten census records to build an interactive explorer, and ask me any clarifying questions. Fable 5.2 had the wheel for most of it. I spent two or three hours following up with things like 'what other ideas do you have to visualize this?' and 'change the UX to be easier to understand.'"
     - "I could have been more specific, but it was more fun to see what it came up with. As a final bit of polish, I had it make a video of a census taker navigating a street. It made me want to try this with more data that had previously felt too tedious to explore."
+  update: "In November, I expanded the project to handwritten census records from 1910 through 1950. I also had Fable make a short film about a family the project traced through all five censuses."
+  update_url: "https://x.com/mstockton/status/2123937330683683266"
 
 - title: "Using past sessions to improve project memory"
   slug: "using-past-sessions-to-improve-project-memory"
@@ -36,6 +96,7 @@
 
 - title: "Leading an engineering team through the change"
   slug: "leading-an-engineering-team-through-change"
+  archived: true
   date: "Oct 31, 2026"
   datetime: "2026-10-31"
   theme: "Company adoption"
@@ -180,6 +241,8 @@
     - "I built a CLI to pull down my Twitter data and create searchable embeddings. Claude Code can use the CLI, so I can ask questions about the archive from inside the project."
     - "I like a lot of longer AI posts and then never circle back to read them. I talked into MacWhisper and asked Claude Code to look over the last three months and find the twenty things it thought were most worth reading."
     - "The instruction was mostly me rambling about what I wanted. It put together a reading list from material I'd already saved."
+  update: "In November, I used the archive while refactoring my skills and agent instructions. I asked it to find useful ideas from posts I'd saved, then shared a shortlist of skills and examples of instructions people put in their agent files."
+  update_url: "https://x.com/mstockton/status/2120966775969841466"
 
 - title: "Experienced engineers still matter"
   slug: "experienced-engineers-still-matter"
